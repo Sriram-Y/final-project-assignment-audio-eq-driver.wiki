@@ -2,9 +2,11 @@
 This page provides an overview of Sonal Tamrakar's contribution to the AESD Final Project with collaboration with Sriram Yadavalli.
 # Video Outline
 The video demonstrates: 
-* Project Overview
-* Individual Responsibility
+* Project Overview 
 * Hardware Utilized
+* Setup sound related kernel modules (ALSA)
+* Integrate audio capture/playback
+* Manage PCM (Pulse Code Modulation) devices
 * Application 
 * Demonstration and Testing
 # Challenges
