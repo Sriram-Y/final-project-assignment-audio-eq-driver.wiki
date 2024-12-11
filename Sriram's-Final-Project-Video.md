@@ -2,7 +2,7 @@
 This page provides an overview of Sriram's contribution to the AESD Final Project Audio EQ Driver, done in collaboration with Sonal Tamrakar.
 
 # Video Outline
-[Audio EQ Driver Demo (Sriram)](https://www.youtube.com/)
+[Audio EQ Driver Demo (Sriram)](https://youtu.be/qxwkquEaXIA)
 
 The video demonstrates:
 - Starting the audio eq driver application
