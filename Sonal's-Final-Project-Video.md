@@ -1,7 +1,7 @@
 # Overview
 This page provides an overview of Sonal Tamrakar's contribution to the AESD Final Project with collaboration with Sriram Yadavalli.
 # Video Outline
-[Audio EQ Driver Demo (Sonal)](https://www.youtube.com/)   
+[Audio EQ Driver Demo (Sonal)](https://youtu.be/g1B5mgc2oYw)   
 The video demonstrates: 
 * Project Overview 
 * Hardware Utilized
