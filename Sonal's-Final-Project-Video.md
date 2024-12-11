@@ -7,7 +7,6 @@ The video demonstrates:
 * Setup sound related kernel modules (ALSA)
 * Integrate audio capture/playback
 * Manage PCM (Pulse Code Modulation) devices
-* Application 
 * Demonstration and Testing
 # Challenges
 My most difficult challenge when implementing this project were:
